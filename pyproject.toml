@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rf-exposure-limits"
+version = "0.1.0"
+description = "RF exposure limits and routine-evaluation exemptions"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+plot = ["matplotlib", "numpy"]
+test = ["pytest"]
+
+[project.scripts]
+rfx = "rfexposure.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
